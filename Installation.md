@@ -34,3 +34,10 @@ The npm package is significantly outdated. You can try installing master:
 ```bash
 npm install 'git://github.com/JustinTulloss/zeromq.node.git'
 ```
+
+# Installation on windows
+You can try installing this unmerged pull request:
+<https://github.com/JustinTulloss/zeromq.node/pull/119>
+```bash
+npm install 'git://github.com/mscdex/zeromq.node.git'
+```
