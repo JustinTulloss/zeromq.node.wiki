@@ -42,3 +42,4 @@ You can try installing this unmerged pull request:
 npm install 'git://github.com/mscdex/zeromq.node.git'
 ```
 Note: <https://github.com/JustinTulloss/zeromq.node/issues/168#issuecomment-11804229>
+Note2: <https://github.com/JustinTulloss/zeromq.node/issues/182>
