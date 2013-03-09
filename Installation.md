@@ -35,7 +35,7 @@ The npm package is significantly outdated. You can try installing master:
 npm install 'git://github.com/JustinTulloss/zeromq.node.git'
 ```
 
-# Installation on windows
+# Installation on Windows
 You can try installing this unmerged pull request:
 <https://github.com/JustinTulloss/zeromq.node/pull/119>
 ```bash
@@ -44,3 +44,7 @@ npm install 'git://github.com/mscdex/zeromq.node.git'
 Note: <https://github.com/JustinTulloss/zeromq.node/issues/168#issuecomment-11804229>
 
 Note2: <https://github.com/JustinTulloss/zeromq.node/issues/182>
+
+# Installation on MacOS
+In case you get an error 'Error: not found: make':
+http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools
