@@ -41,9 +41,10 @@ You can try installing this unmerged pull request:
 ```bash
 npm install 'git://github.com/mscdex/zeromq.node.git'
 ```
-Note: <https://github.com/JustinTulloss/zeromq.node/issues/168#issuecomment-11804229>
-
-Note2: <https://github.com/JustinTulloss/zeromq.node/issues/182>
+Related issues:
+ * <https://github.com/JustinTulloss/zeromq.node/issues/168>
+ * <https://github.com/JustinTulloss/zeromq.node/pull/119>
+ * <https://github.com/JustinTulloss/zeromq.node/issues/182>
 
 # Installation on MacOS
 In case you get an error 'Error: not found: make':
