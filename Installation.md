@@ -23,25 +23,12 @@ Also you'll probably need to install g++:
 sudo apt-get install g++
 ```
 
-# Installation of 2.x package
-There's a npm package for version 2.x that you can install using
+# Installation of the package
 ```bash
 npm install zmq
 ```
 
-# Installation of 3.x package
-The npm package is significantly outdated. You can try installing master:
-```bash
-npm install 'git://github.com/JustinTulloss/zeromq.node.git'
-```
-
-# Installation on Windows
-You can try installing this unmerged pull request:
-<https://github.com/JustinTulloss/zeromq.node/pull/119>
-```bash
-npm install 'git://github.com/mscdex/zeromq.node.git'
-```
-Related issues:
+# Windows installation related issues
  * <https://github.com/JustinTulloss/zeromq.node/issues/168>
  * <https://github.com/JustinTulloss/zeromq.node/pull/119>
  * <https://github.com/JustinTulloss/zeromq.node/issues/182>
