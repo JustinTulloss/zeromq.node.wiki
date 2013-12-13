@@ -6,18 +6,14 @@ https://launchpad.net/~chris-lea/+archive/zeromq
 sudo add-apt-repository ppa:chris-lea/zeromq
 sudo add-apt-repository ppa:chris-lea/libpgm
 sudo apt-get update
-sudo apt-get install libzmq3-dev
+sudo apt-get install libzmq3-dev # or libzmq-dev to install libzmq 2.x
 ```
 
-To list all available versions of libzmq-dev you can use the following command
+To list all available versions of libzmq3-dev and libzmq-dev you can use the following command
 ```bash
-apt-cache showpkg libzmq-dev
+apt-cache showpkg libzmq3-dev libzmq-dev
 ```
 and install one of them using:
-```bash
-sudo apt-get install libzmq-dev
-```
-or
 ```bash
 sudo apt-get install libzmq-dev=2.1.7-1~natty1
 ```
