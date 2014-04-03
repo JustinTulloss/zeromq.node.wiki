@@ -37,6 +37,9 @@ npm install zmq
 In case you get an error 'Error: not found: make':
 http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools
 
+In case you get the error, 'gyp-node rebuild':
+https://github.com/JustinTulloss/zeromq.node/issues/291
+
 On OS X Mavericks (at least), pkg-config is not installed by default and this is not detected . You need to install it manually and it not detected by the installer, so you if you use MacPorts, type:
 
 ```
