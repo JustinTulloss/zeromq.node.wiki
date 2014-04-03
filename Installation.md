@@ -24,9 +24,19 @@ sudo apt-get install g++
 ```
 
 # Installation of the package
+You need to first install the actual zeromq binaries either by using a package manager (for example on the Mac OS X):
+
+```
+sudo port install zeromq
+```
+
+Then for every node.js project you have, you need to change to that directory and run
+
 ```bash
 npm install zmq
 ```
+
+Note that you that you can't do a global install. In node.js, once you require something, it needs to be in that directory (AFAIK), so don't try the '-g' global flag
 
 # Windows installation related issues
  * <https://github.com/JustinTulloss/zeromq.node/issues/168>
