@@ -36,3 +36,15 @@ npm install zmq
 # Installation on MacOS
 In case you get an error 'Error: not found: make':
 http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools
+
+On OS X Mavericks (at least), pkg-config is not installed by default and this is not detected . You need to install it manually and it not detected by the installer, so you if you use MacPorts, type:
+
+```
+sudo port install pkgconfig
+```
+
+If you are using homebrew it is
+
+```
+sudo homebrew install pkg-config
+```
