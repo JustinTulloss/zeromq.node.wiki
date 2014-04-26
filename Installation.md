@@ -36,6 +36,8 @@ Then for every node.js project you have, you need to change to that directory an
 npm install zmq
 ```
 
+(For installation on linux without root access, see [Installation on Linux / bsd without root access] (#installation-on-linux--bsd-without-root-access) )
+
 Note that you that you can't do a global install. In node.js, once you require something, it needs to be in that directory (AFAIK), so don't try the '-g' global flag
 
 # Windows installation related issues
@@ -58,4 +60,20 @@ If you are using homebrew it is
 
 ```
 sudo homebrew install pkg-config
+```
+
+# Installation on Linux / bsd without root access
+
+If you don't have root access, download zeromq 3.2.4, install with configure --prefix, then export CXXFLAGS and LDFLAGS. Instructions :
+
+```
+# For freebsd, use fetch instead of wget
+wget http://download.zeromq.org/zeromq-3.2.4.tar.gz
+tar -xf zeromq-3.2.4.tar.gz
+cd zeromq-3.2.4
+./configure --prefix=$(readlink -f ..)
+make && make install
+export CXXFLAGS="-I $(readlink -f ../include)"
+export LDFLAGS="-L $(readlink -f ../lib) -Wl,-rpath=$(readlink -f ../lib)"
+npm install zmq
 ```
