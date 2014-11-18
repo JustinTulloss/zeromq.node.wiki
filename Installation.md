@@ -40,7 +40,19 @@ npm install zmq
 
 Note that you that you can't do a global install. In node.js, once you require something, it needs to be in that directory (AFAIK), so don't try the '-g' global flag
 
-# Windows installation related issues
+# Installation on Windows
+In order to `npm install zmq` on Window you will first need to setup some pre-requisites...
+ 1. Obviously you need node installed.
+ 1. Download and install [Python 2.7](https://www.python.org/downloads/).  Make sure you don't install 3.x by mistake as it won't work.
+ 1. Set the `PYTHON` environment variable to the exact location of the python.exe you just installed.  Make sure to include the `python.exe` part at shown here: `PYTHON=C:\DEV\APPS\Python\Python2.7\python.exe`
+ 1. Add the Python folder to your path.  
+ 1. download and install [Visual Studio Express](http://www.visualstudio.com/downloads/download-visual-studio-vs#DownloadFamilies_4).  If you are on Windows 8 I believe '''Visual Studio Express for Windows'''.  Windows 7 and below want '''Visual Studio Express for Windows Desktop''.  (You may be able to get away with just Visual C++ Express instead of the whole Visual Studio package.)
+ 1. Now you should finally be able to install zmq.
+```
+    npm install zmq
+```
+Some additional help if you have problems might be found here:
+
  * <https://github.com/JustinTulloss/zeromq.node/issues/168>
  * <https://github.com/JustinTulloss/zeromq.node/pull/119>
  * <https://github.com/JustinTulloss/zeromq.node/issues/182>
