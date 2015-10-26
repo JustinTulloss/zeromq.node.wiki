@@ -71,7 +71,7 @@ sudo port install pkgconfig
 If you are using homebrew it is
 
 ```
-sudo homebrew install pkg-config
+sudo brew install pkg-config
 ```
 
 # Installation on Linux / bsd without root access
